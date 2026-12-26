@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Sahil Kumar 👋
 
-<!--
-**sahil-kumar-devloper/sahil-kumar-devloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI/ML) Student at Galgotias University.
 
-Here are some ideas to get you started:
+💻 Currently learning:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C Programming
+- Python
+- Java
+- Data Structures & Algorithms
+- Artificial Intelligence & Machine Learning
+
+🚀 My Goals:
+
+- Build real-world projects
+- Contribute to Open Source
+- Improve my problem-solving skills
+- Become a Software Engineer
+
+📌 Welcome to my GitHub profile!
